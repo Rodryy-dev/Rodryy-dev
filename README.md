@@ -43,7 +43,7 @@
   <a href="https://www.linkedin.com/in/rodrigo-jes%C3%BAs-neyra-cruz-7a9806458/">
     <img src="https://img.shields.io/badge/LinkedIn-7aa2f7?style=for-the-badge&logo=linkedin&logoColor=1a1b26" alt="LinkedIn" />
   </a>
-  <a href="mailto:tu-correo@ejemplo.com">
+  <a href="mailto:rodrigonec2011@gmail.com">
     <img src="https://img.shields.io/badge/Email-bb9af7?style=for-the-badge&logo=gmail&logoColor=1a1b26" alt="Email" />
   </a>
 </p>
