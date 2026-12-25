@@ -1,6 +1,6 @@
 <div align="center">
-  <!-- Banner superior animado estilo terminal -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Hola,%20soy%20Rodrigo&fontSize=42&fontColor=a9b1d6&animation=twinkling&fontAlignY=38&desc=Rodryy-dev%20|%20Linux%20Enthusiast%20%26%20Developer&descAlignY=60&descSize=18" width="100%" />
+  <h1>Hola, soy Rodrigo 👋</h1>
+  <p><strong>Rodryy-dev</strong> | Linux Enthusiast & Developer</p>
 </div>
 
 <p align="center">
@@ -21,20 +21,12 @@
 ### 🛠️ Tech Stack & Herramientas
 
 <p align="left">
-  <!-- Reemplaza o agrega los lenguajes que uses en: https://skillicons.dev -->
   <img src="https://skillicons.dev/icons?i=linux,git,github,bash,vscode,python,js,html,css&theme=dark" />
 </p>
 
 ---
 
 ### 📊 Estadísticas de GitHub
-
-<div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Rodryy-dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1b26&include_all_commits=true&count_private=true" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rodryy-dev&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=1a1b26" />
-</div>
-
-<br/>
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rodryy-dev&theme=tokyonight&hide_border=true&background=1a1b26" alt="GitHub Streak" />
@@ -48,7 +40,7 @@
   <a href="https://github.com/Rodryy-dev">
     <img src="https://img.shields.io/badge/GitHub-1a1b26?style=for-the-badge&logo=github&logoColor=a9b1d6" alt="GitHub" />
   </a>
-  <a href="https://www.linkedin.com/in/TU-USUARIO">
+  <a href="https://www.linkedin.com/in/rodrigo-jes%C3%BAs-neyra-cruz-7a9806458/">
     <img src="https://img.shields.io/badge/LinkedIn-7aa2f7?style=for-the-badge&logo=linkedin&logoColor=1a1b26" alt="LinkedIn" />
   </a>
   <a href="mailto:tu-correo@ejemplo.com">
