@@ -4,7 +4,7 @@
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=500&lines=Construyendo+c%C3%B3digo+desde+Linux+Mint;Amante+de+la+terminal+y+Zsh;Aprendiendo+algo+nuevo+cada+d%C3%ADa" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=500&lines=Construyendo+c%C3%B3digo+desde+Linux+Mint;Amante+de+la+terminal;Aprendiendo+algo+nuevo+cada+d%C3%ADa" alt="Typing SVG" />
 </p>
 
 ---
